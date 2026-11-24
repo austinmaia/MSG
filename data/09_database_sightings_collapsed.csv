@@ -1,0 +1,153 @@
+record_id,date,boat,group_number,group_type,species_overall,behaviour,acoustic_recording,guiana_min,guiana_max,guiana_best,bottlenose_min,bottlenose_max,bottlenose_best,total_min,total_max,total_best,guiana_prop_best,bottlenose_prop_best
+1,2023-02-27,1,1,SSG,Sotalia guianensis,Milling,NA,3,4,3,0,0,0,3,4,3,1,0
+2,2023-02-27,1,2,SSG,Sotalia guianensis,Travelling,NA,6,8,7,0,0,0,6,8,7,1,0
+3,2023-02-27,1,3,SSG,Sotalia guianensis,Social,NA,3,3,3,0,0,0,3,3,3,1,0
+4,2023-02-28,1,1,SSG,Sotalia guianensis,Resting,NA,5,7,5,0,0,0,5,7,5,1,0
+5,2023-02-28,1,2,SSG,Sotalia guianensis,Resting/Social,NA,14,20,17,0,0,0,14,20,17,1,0
+6,2023-02-28,1,3,SSG,Sotalia guianensis,Travelling,NA,1,1,1,0,0,0,1,1,1,1,0
+7,2023-02-28,1,4,SSG,Tursiops truncatus,Travelling,NA,0,0,0,1,1,1,1,1,1,0,1
+8,2023-02-28,1,5,SSG,Tursiops truncatus,Travelling,NA,0,0,0,4,4,4,4,4,4,0,1
+9,2023-02-28,1,6,SSG,Tursiops truncatus,Social,NA,0,0,0,7,7,7,7,7,7,0,1
+10,2023-02-28,1,7,SSG,Tursiops truncatus,Social,NA,0,0,0,8,10,10,8,10,10,0,1
+11,2023-03-01,1,1,SSG,Tursiops truncatus,Travelling,NA,0,0,0,7,10,7,7,10,7,0,1
+12,2023-03-01,1,2,MSG,Sotalia guianensis,Social,NA,20,30,20,4,4,4,24,34,24,0.8333333333333334,0.16666666666666666
+13,2023-03-01,1,3,SSG,Sotalia guianensis,Foraging,NA,4,4,4,0,0,0,4,4,4,1,0
+14,2023-03-02,1,1,SSG,Tursiops truncatus,Foraging,0053,0,0,0,1,1,1,1,1,1,0,1
+15,2023-03-02,1,2,SSG,Tursiops truncatus,Foraging,0053,0,0,0,3,3,3,3,3,3,0,1
+16,2023-03-02,1,3,SSG,Tursiops truncatus,Foraging,0055,0,0,0,7,9,8,7,9,8,0,1
+17,2023-03-02,1,4,SSG,Tursiops truncatus,Social,0056,0,0,0,6,6,6,6,6,6,0,1
+18,2023-03-02,1,5,SSG,Sotalia guianensis,Resting,NA,5,7,7,0,0,0,5,7,7,1,0
+19,2023-03-02,1,6,SSG,Sotalia guianensis,Resting,0057,8,11,11,0,0,0,8,11,11,1,0
+20,2023-03-02,1,7,SSG,Tursiops truncatus,Resting,NA,0,0,0,8,8,8,8,8,8,0,1
+21,2023-03-03,1,1,SSG,Sotalia guianensis,Unknown,NA,2,3,3,0,0,0,2,3,3,1,0
+22,2023-03-03,1,2,MSG,Sotalia guianensis,Social,NA,3,3,3,2,3,3,5,6,6,0.5,0.5
+23,2023-03-03,1,3,SSG,Sotalia guianensis,Foraging,NA,5,6,6,0,0,0,5,6,6,1,0
+24,2023-03-03,2,1,SSG,Tursiops truncatus,Travelling,T0000002,0,0,0,2,2,2,2,2,2,0,1
+25,2023-03-03,2,2,MSG,Sotalia guianensis,Social,T0000003-T0000006,3,3,3,2,3,3,5,6,6,0.5,0.5
+26,2023-03-03,2,3,SSG,Tursiops truncatus,Travelling,T0000007,0,0,0,4,4,4,4,4,4,0,1
+27,2023-03-04,1,1,SSG,Tursiops truncatus,Unknown,NA,0,0,0,1,1,1,1,1,1,0,1
+28,2023-03-04,1,2,SSG,Sotalia guianensis,Unknown,NA,1,1,1,0,0,0,1,1,1,1,0
+29,2023-03-04,1,3,SSG,Sotalia guianensis,Unknown,NA,3,3,3,0,0,0,3,3,3,1,0
+30,2023-03-04,1,4,SSG,Sotalia guianensis,Foraging,NA,2,5,5,0,0,0,2,5,5,1,0
+31,2023-03-04,1,5,SSG,Sotalia guianensis,Social,NA,8,10,9,0,0,0,8,10,9,1,0
+32,2023-03-04,1,6,SSG,Tursiops truncatus,Social,NA,0,0,0,2,2,2,2,2,2,0,1
+33,2023-03-04,2,1,SSG,Tursiops truncatus,Foraging,T0000009,0,0,0,1,2,1,1,2,1,0,1
+34,2023-03-04,2,2,SSG,Sotalia guianensis,Foraging,NA,2,3,3,0,0,0,2,3,3,1,0
+35,2023-03-04,2,3,SSG,Sotalia guianensis,Milling,T0000012-16 (check),7,9,9,0,0,0,7,9,9,1,0
+36,2023-03-04,2,4,SSG,Tursiops truncatus,Travelling,T000017,0,0,0,4,4,4,4,4,4,0,1
+37,2023-03-05,1,1,SSG,Sotalia guianensis,Unknown,NA,3,3,3,0,0,0,3,3,3,1,0
+38,2023-03-06,1,1,SSG,Tursiops truncatus,Milling,NA,0,0,0,2,2,2,2,2,2,0,1
+39,2023-03-06,1,2,SSG,Tursiops truncatus,Travelling,NA,0,0,0,3,3,3,3,3,3,0,1
+40,2023-03-06,1,3,SSG,Sotalia guianensis,Foraging,NA,5,5,5,0,0,0,5,5,5,1,0
+41,2023-03-06,1,4,MSG,Sotalia guianensis,Social,NA,20,30,30,15,20,15,35,50,45,0.6666666666666666,0.3333333333333333
+42,2023-03-06,2,1,SSG,Sotalia guianensis,Foraging,T0000001 (fix),6,9,9,0,0,0,6,9,9,1,0
+43,2023-03-06,2,2,SSG,Sotalia guianensis,Milling,T0000003 (fix),5,9,9,0,0,0,5,9,9,1,0
+44,2023-03-06,2,3,SSG,Sotalia guianensis,Foraging,T0000004/T0000005 (fix names and splice 05 for MSG),5,5,5,0,0,0,5,5,5,1,0
+45,2023-03-06,2,4,MSG,Sotalia guianensis,Social,"T0000005, 06, and 07 (fix names and splice 05 ~2500 s)",20,30,30,15,20,15,35,50,45,0.6666666666666666,0.3333333333333333
+46,2023-04-26,1,1,SSG,NA,Traveling,16 first minutes,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+47,2023-04-26,1,2,SSG,NA,Traveling,16,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+48,2023-04-26,1,3,MSG,NA,social,17,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+49,2023-04-26,1,4,SSG,NA,social,18,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+50,2023-04-26,1,5,SSG,Sotalia guianensis,social,NA,7,9,9,0,0,0,7,9,9,1,0
+51,2023-04-26,1,6,SSG,Sotalia guianensis,traveling,NA,5,7,7,0,0,0,5,7,7,1,0
+52,2023-04-27,1,1,SSG,Sotalia guianensis,milling,NA,2,2,2,0,0,0,2,2,2,1,0
+53,2023-04-27,1,2,SSG,Sotalia guianensis,social,NA,5,5,5,0,0,0,5,5,5,1,0
+54,2023-04-27,1,3,SSG,Sotalia guianensis,unknown,19-21,7,7,7,0,0,0,7,7,7,1,0
+55,2023-04-28,1,1,SSG,Sotalia guianensis,milling,NA,3,4,4,0,0,0,3,4,4,1,0
+56,2023-04-28,1,2,SSG,Sotalia guianensis,unknown,TC00000006-8,2,2,2,0,0,0,2,2,2,1,0
+57,2023-04-28,1,3,SSG,Sotalia guianensis,unknown,TC000000010-11,4,4,4,0,0,0,4,4,4,1,0
+58,2023-04-28,1,4,SSG,Sotalia guianensis,unknown,TC000000012-18,8,10,10,0,0,0,8,10,10,1,0
+59,2023-04-29,1,1,SSG,Sotalia guianensis,resting,NA,3,3,3,0,0,0,3,3,3,1,0
+60,2023-04-29,1,2,SSG,Sotalia guianensis,foraging,TC000000024,4,4,4,0,0,0,4,4,4,1,0
+61,2023-04-29,1,3,SSG,Sotalia guianensis,traveling,NA,2,2,2,0,0,0,2,2,2,1,0
+62,2024-02-29,1,1,SSG,Sotalia guianensis,resting,None,4,5,4,0,0,0,4,5,4,1,0
+63,2024-02-29,1,2,SSG,Sotalia guianensis,resting,None,7,11,10,0,0,0,7,11,10,1,0
+64,2024-02-29,1,3,SSG,Sotalia guianensis,resting,"51, 52",4,7,5,0,0,0,4,7,5,1,0
+65,2024-02-29,1,4,MSG,Sotalia guianensis,travel,None,10,12,11,2,3,2,12,15,13,0.8461538461538461,0.15384615384615385
+66,2024-02-29,1,5,SSG,Tursiops truncatus,travel,53,0,0,0,4,5,5,4,5,5,0,1
+67,2024-02-29,1,6,SSG,Sotalia guianensis,social,None,7,10,10,0,0,0,7,10,10,1,0
+68,2024-02-29,1,7,SSG,Sotalia guianensis,travel,None,2,2,2,0,0,0,2,2,2,1,0
+69,2024-03-01,1,1,SSG,Sotalia guianensis,milling,None,3,8,4,0,0,0,3,8,4,1,0
+70,2024-03-01,1,2,SSG,Sotalia guianensis,Milling,None,4,4,4,0,0,0,4,4,4,1,0
+71,2024-03-01,1,3,SSG,Sotalia guianensis,resting,54,6,12,10,0,0,0,6,12,10,1,0
+72,2024-03-03,1,1,SSG,Tursiops truncatus,resting,"55, 56, 57",0,0,0,4,11,10,4,11,10,0,1
+73,2024-03-03,1,2,MSG,Sotalia guianensis,social,"58, 59, 60",14,18,15,12,16,15,26,34,30,0.5,0.5
+74,2024-03-03,1,3,MSG,Sotalia guianensis,milling,61,6,10,8,6,10,8,12,20,16,0.5,0.5
+75,2024-03-04,1,1,SSG,Tursiops truncatus,Foraging,NA,0,0,0,1,1,1,1,1,1,0,1
+76,2024-03-04,1,2,SSG,Sotalia guianensis,resting,NA,12,25,20,0,0,0,12,25,20,1,0
+77,2024-03-04,1,3,SSG,Sotalia guianensis,resting,62,12,20,20,0,0,0,12,20,20,1,0
+78,2024-03-04,1,4,SSG,Sotalia guianensis,milling,"63, 64",15,40,30,0,0,0,15,40,30,1,0
+79,2024-03-04,1,5,MSG,Sotalia guianensis,social,NA,10,20,15,2,3,3,12,23,18,0.8333333333333334,0.16666666666666666
+80,2024-03-04,1,6,SSG,Sotalia guianensis,Foraging,65,2,5,4,0,0,0,2,5,4,1,0
+81,2024-03-05,1,1,SSG,Sotalia guianensis,Resting,66,4,6,5,0,0,0,4,6,5,1,0
+82,2024-03-05,1,2,SSG,Sotalia guianensis,resting,"67, 68",5,8,7,0,0,0,5,8,7,1,0
+83,2024-03-05,1,3,SSG,Sotalia guianensis,social,69,6,8,7,0,0,0,6,8,7,1,0
+84,2024-03-05,1,4,SSG,Sotalia guianensis,foraging,NA,1,3,3,0,0,0,1,3,3,1,0
+85,2024-03-05,1,5,SSG,Sotalia guianensis,social,"70, 71",6,10,8,0,0,0,6,10,8,1,0
+86,2024-03-05,1,6,SSG,Sotalia guianensis,travel,NA,3,3,3,0,0,0,3,3,3,1,0
+87,2024-03-05,1,7,SSG,Sotalia guianensis,Foraging,72,3,6,4,0,0,0,3,6,4,1,0
+88,2024-03-06,1,1,SSG,Tursiops truncatus,resting,NA,0,0,0,1,1,1,1,1,1,0,1
+89,2024-03-06,1,2,SSG,Sotalia guianensis,resting,"73, 74, 75",6,14,NA,0,0,0,6,14,NA,NA,NA
+90,2024-03-06,1,3,SSG,Sotalia guianensis,resting,NA,2,2,2,0,0,0,2,2,2,1,0
+91,2024-03-06,1,4,SSG,Sotalia guianensis,Foraging,NA,3,6,5,0,0,0,3,6,5,1,0
+92,2024-03-06,1,5,SSG,Sotalia guianensis,travel,NA,4,4,4,0,0,0,4,4,4,1,0
+93,2024-03-06,1,6,SSG,Sotalia guianensis,milling,NA,10,12,12,0,0,0,10,12,12,1,0
+94,2024-03-06,1,7,SSG,Sotalia guianensis,milling,NA,10,12,10,0,0,0,10,12,10,1,0
+95,2024-03-06,1,8,SSG,Sotalia guianensis,social,76,8,12,10,0,0,0,8,12,10,1,0
+96,2024-03-06,1,9,SSG,Sotalia guianensis,travel,"77, 78",8,11,10,0,0,0,8,11,10,1,0
+97,2024-03-06,1,10,SSG,Sotalia guianensis,social,"78 (end), 79",8,12,12,0,0,0,8,12,12,1,0
+98,2024-03-06,1,11,SSG,Sotalia guianensis,social,NA,10,12,12,0,0,0,10,12,12,1,0
+99,2024-03-06,1,12,SSG,Sotalia guianensis,travel,80,5,6,5,0,0,0,5,6,5,1,0
+100,2024-03-06,1,13,SSG,Sotalia guianensis,travel,NA,3,3,3,0,0,0,3,3,3,1,0
+101,2024-03-06,1,14,MSG,Sotalia guianensis,social,"81, 82",20,30,25,5,8,5,25,38,30,0.8333333333333334,0.16666666666666666
+102,2024-03-07,1,1,SSG,Sotalia guianensis,Travel,NA,3,3,3,0,0,0,3,3,3,1,0
+103,2024-03-07,1,2,SSG,Sotalia guianensis,foraging,NA,5,7,5,0,0,0,5,7,5,1,0
+104,2024-03-07,1,3,SSG,Sotalia guianensis,Foraging,NA,3,6,6,0,0,0,3,6,6,1,0
+105,2024-03-07,1,4,SSG,Sotalia guianensis,foraging,NA,3,5,3,0,0,0,3,5,3,1,0
+106,2024-03-07,1,5,SSG,Sotalia guianensis,foraging,NA,2,4,2,0,0,0,2,4,2,1,0
+107,2024-03-07,1,6,SSG,Sotalia guianensis,Milling,NA,7,8,7,0,0,0,7,8,7,1,0
+108,2024-03-07,1,7,SSG,Sotalia guianensis,Milling,NA,3,5,4,0,0,0,3,5,4,1,0
+109,2024-03-07,1,8,SSG,Sotalia guianensis,Milling,NA,5,10,7,0,0,0,5,10,7,1,0
+110,2024-10-08,1,1,SSG,Sotalia guianensis,Resting,352,8,12,10,0,0,0,8,12,10,1,0
+111,2024-10-08,1,2,SSG,Sotalia guianensis,Resting,353,4,6,4,0,0,0,4,6,4,1,0
+112,2024-10-08,1,3,SSG,Sotalia guianensis,Travel,354,8,18,15,0,0,0,8,18,15,1,0
+113,2024-10-08,1,4,SSG,Sotalia guianensis,Milling,"355, 356",6,25,15,0,0,0,6,25,15,1,0
+114,2024-10-08,1,5,SSG,Sotalia guianensis,Resting,358,6,10,8,0,0,0,6,10,8,1,0
+115,2024-10-08,1,6,SSG,Sotalia guianensis,Travel,"359, 360",6,8,7,0,0,0,6,8,7,1,0
+116,2024-10-08,1,7,SSG,Sotalia guianensis,Social,"361, 362",5,6,5,0,0,0,5,6,5,1,0
+117,2024-10-08,1,8,SSG,Sotalia guianensis,Social,363,5,8,6,0,0,0,5,8,6,1,0
+118,2024-10-09,1,1,SSG,Tursiops truncatus,Foraging,"364, 365, 366, 367, 368",0,0,0,6,7,7,6,7,7,0,1
+119,2024-10-09,1,2,SSG,Tursiops truncatus,Social,"369, 370 (fun one), 371",0,0,0,6,8,7,6,8,7,0,1
+120,2024-10-09,1,3,SSG,Sotalia guianensis,Travel,"372, 373, 374, 376",15,25,21,0,0,0,15,25,21,1,0
+121,2024-10-09,1,4,SSG,Tursiops truncatus,Travel,NA,0,0,0,1,2,1,1,2,1,0,1
+122,2024-10-10,1,1,SSG,Tursiops truncatus,Resting,"377, 378",0,0,0,7,15,10,7,15,10,0,1
+123,2024-10-10,1,2,SSG,Sotalia guianensis,Travel,"379, 380, 381, 382",10,15,12,0,0,0,10,15,12,1,0
+124,2024-10-10,1,3,SSG,Sotalia guianensis,Travel,"383, 384, 385",8,12,10,0,0,0,8,12,10,1,0
+125,2024-10-10,1,4,SSG,Sotalia guianensis,Travel,386,8,11,11,0,0,0,8,11,11,1,0
+126,2024-10-10,1,5,SSG,Tursiops truncatus,Travel,387,0,0,0,6,10,10,6,10,10,0,1
+127,2024-10-11,1,1,SSG,Sotalia guianensis,Travel,388,4,5,5,0,0,0,4,5,5,1,0
+128,2024-10-11,1,2,SSG,Sotalia guianensis,Travel,"389, 390, 391",4,8,6,0,0,0,4,8,6,1,0
+129,2024-10-11,1,3,SSG,Tursiops truncatus,Travel,"392, 393, 394",0,0,0,6,10,8,6,10,8,0,1
+130,2024-10-12,1,1,SSG,Tursiops truncatus,Resting,"395, 396",0,0,0,12,15,14,12,15,14,0,1
+131,2024-10-12,1,2,SSG,Sotalia guianensis,Foraging,"397, 398",4,7,5,0,0,0,4,7,5,1,0
+132,2024-10-12,1,3,SSG,Sotalia guianensis,Foraging,"399, 400, 401",3,5,3,0,0,0,3,5,3,1,0
+133,2024-10-12,1,4,SSG,Sotalia guianensis,Foraging,"402, 403, 404",4,6,5,0,0,0,4,6,5,1,0
+134,2024-10-13,1,1,SSG,Tursiops truncatus,Foraging,"406, 407, 408, 409, 410",0,0,0,14,16,15,14,16,15,0,1
+135,2024-10-13,1,2,SSG,Sotalia guianensis,Foraging,411,2,3,2,0,0,0,2,3,2,1,0
+136,2024-10-13,1,3,SSG,Tursiops truncatus,Travel,412,0,0,0,5,8,6,5,8,6,0,1
+137,2024-10-14,1,1,SSG,Tursiops truncatus,Travel,NA,0,0,0,2,2,2,2,2,2,0,1
+138,2024-10-14,1,2,SSG,Sotalia guianensis,Travel,413,5,8,6,0,0,0,5,8,6,1,0
+139,2024-10-14,1,3,SSG,Sotalia guianensis,Foraging,414,2,6,6,0,0,0,2,6,6,1,0
+140,2024-10-14,1,4,SSG,Sotalia guianensis,Social,415,2,4,3,0,0,0,2,4,3,1,0
+141,2024-10-14,1,5,MSG,Sotalia guianensis,Social,416,20,26,24,15,17,16,35,43,40,0.6,0.4
+142,2024-10-15,1,1,SSG,Sotalia guianensis,milling,"417, 418",11,15,13,0,0,0,11,15,13,1,0
+143,2024-10-15,1,2,SSG,Tursiops truncatus,Resting,"419, 420",0,0,0,10,14,12,10,14,12,0,1
+144,2024-10-15,1,3,MSG,Sotalia guianensis,Travel,"421, 422",10,15,14,10,14,12,20,29,26,0.5384615384615384,0.46153846153846156
+145,2024-10-16,1,1,SSG,Tursiops truncatus,Travel,"424, 425",0,0,0,12,16,14,12,16,14,0,1
+146,2024-10-16,1,2,SSG,Sotalia guianensis,travel,426,10,16,12,0,0,0,10,16,12,1,0
+147,2024-10-16,1,3,SSG,Sotalia guianensis,milling,427,11,15,13,0,0,0,11,15,13,1,0
+148,2024-10-16,1,4,SSG,Sotalia guianensis,travel,"428, 429",5,7,6,0,0,0,5,7,6,1,0
+149,2024-10-17,1,1,SSG,Tursiops truncatus,Resting,"430, 431",0,0,0,7,9,8,7,9,8,0,1
+150,2024-10-17,1,2,SSG,Sotalia guianensis,foraging,432,7,11,8,0,0,0,7,11,8,1,0
+151,2024-10-17,1,3,SSG,Sotalia guianensis,Milling,"433, 434",15,20,17,0,0,0,15,20,17,1,0
+152,2024-10-17,1,4,SSG,Sotalia guianensis,social,436,6,12,8,0,0,0,6,12,8,1,0
